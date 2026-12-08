@@ -1,17 +1,14 @@
 
 <div align="center">
 
-# Hi, I'm Harshali Itkar 👋
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1D4ED8,100:38BDF8&height=220&section=header&text=Harshali%20Itkar&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Aspiring%20Software%20Development%20Engineer&descAlignY=60&descSize=17"/>
 
-### Aspiring Software Development Engineer
-
-**Java & DSA | Web Development | AI/ML Projects**
-
-Passionate about building useful software and solving real-world problems.
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Java+%26+Data+Structures;Web+Development;AI%2FML+Project+Experience;Passionate+Problem+Solver)](https://git.io/typing-svg)
 
 </div>
 
 ---
+
 
 ## 👩‍💻 About Me
 
