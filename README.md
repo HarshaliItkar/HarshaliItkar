@@ -82,22 +82,15 @@ An AI-driven healthcare application designed to predict patient readmission risk
 
 ### 🤟 Real-Time Sign Language Detection
 
-A computer vision application designed to recognize 36 Indian Sign Language gestures, including A–Z and 0–9.
+A collaborative computer vision application for webcam-based sign recognition, with 24 static alphabet classes and a separate nine-class motion recognition pipeline.
 
 **My Contributions:**
-- Responsive web interface
-- Real-time prediction display
-- Frontend and Flask API integration
 - Hand detection and image preprocessing
 - Resizing and normalization
 
-**Tech Stack:**
+**Tech Stack:** Python · OpenCV · MediaPipe · PyTorch
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+[![View Project](https://img.shields.io/badge/View_Project-1D4ED8?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HarshaliItkar/real-time-sign-language-detection)
 
 </td>
 </tr>
