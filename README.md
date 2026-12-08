@@ -50,23 +50,61 @@
 ---
 
 
+
 ## 🚀 Featured Projects
 
-### 🏥 Predictive Patient Readmission System
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Tech:** HTML, CSS, JavaScript, Python, Flask, SHAP
+### 🏥 Patient Readmission Prediction
 
-- Built a responsive interface for patient readmission prediction.
-- Worked on displaying risk levels and care suggestions.
-- Incorporated explainable AI visualizations for risk insights.
+An AI-driven healthcare application designed to predict patient readmission risk and provide explainable insights.
 
-### 🤟 Real-Time Sign Language Detection System
+**My Contributions:**
+- Responsive frontend development
+- Patient input form and risk dashboard
+- Prediction result visualization
+- Personalized care suggestion interface
+- SHAP-based explainability interface
 
-**Tech:** HTML, CSS, JavaScript, Python, Flask, OpenCV, MediaPipe
+**Tech Stack:**
 
-- Developed a responsive frontend for sign language recognition.
-- Worked with prediction results delivered through Flask APIs.
-- Contributed to image preprocessing and hand detection.
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask)
+![SHAP](https://img.shields.io/badge/SHAP-Explainable_AI-blue?style=flat-square)
+
+</td>
+<td width="50%" valign="top">
+
+### 🤟 Real-Time Sign Language Detection
+
+A computer vision application designed to recognize 36 Indian Sign Language gestures, including A–Z and 0–9.
+
+**My Contributions:**
+- Responsive web interface
+- Real-time prediction display
+- Frontend and Flask API integration
+- Hand detection and image preprocessing
+- Resizing and normalization
+
+**Tech Stack:**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+</td>
+</tr>
+</table>
+
+---
+
 
 ## 📚 Research & Achievements
 
@@ -75,3 +113,25 @@
 - Media & Content Executive, I2IC Training and Placement Cell, VIIT.
 - NSS Volunteer at VIIT.
 
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harshaliitkar)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harshaliitkar2211@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HarshaliItkar)
+
+**Open to Software Development Internships and Opportunities**
+
+---
+
+### Thanks for visiting my profile! 💙
+
+*Learning • Building • Growing*
+
+![Profile Views](https://komarev.com/ghpvc/?username=HarshaliItkar&color=blue&style=flat-square&label=Profile+Views)
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1D4ED8,100:38BDF8&height=120&section=footer"/>
+
+</div>
